@@ -1,0 +1,51 @@
+<nav class="navbar navbar-expand-md navbar-light bg-dark">
+    <a href="/" class="navbar-brand"><img src="images/home/logo.png"></a>
+    <ul class="navbar-nav">
+        <li class="nav-item dropdown"><a
+                class="nav-link text-light text-uppercase font-weight-bold px-3 dropdown-toggle" href=""
+                data-toggle="dropdown">ระบบหลังบ้าน (STORE)</a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="/manage">จัดการสินค้า</a>
+
+                <a class="dropdown-item" href="/addForm">บันทึกสินค้า</a>
+            </div>
+        </li>
+        <li class="nav-item dropdown"><a
+                class="nav-link text-light text-uppercase font-weight-bold px-3 dropdown-toggle" href=""
+                data-toggle="dropdown">การขาย(SALES)</a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="/sales/new">ขายสินค้า</a>
+
+                <a class="dropdown-item" href="/sales/all">แสดงรายการขาย</a>
+            </div>
+        </li>
+        <li class="nav-item dropdown"><a
+                class="nav-link text-light text-uppercase font-weight-bold px-3 dropdown-toggle" href=""
+                data-toggle="dropdown">สมาชิก(MEMBER)</a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="/register">สมัครสมาชิก</a>
+                 <a class="dropdown-item" href="/regismanage">จัดการสมาชิก</a>
+            </div>
+        </li>
+        <li class="nav-item dropdown"><a
+                class="nav-link text-light text-uppercase font-weight-bold px-3 dropdown-toggle" href=""
+                data-toggle="dropdown">เข้าสู่ระบบ(LOGIN)</a>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="/login">Login</a>
+                <a class="dropdown-item" href="/logout">Logout</a>
+            </div>
+        </li>
+
+    </ul>
+    <ul>
+        <div class="navbar-nav ml-auto">
+            <% if (user) { %>
+            <li class="nav-item">
+                <span class="nav-link text-wraning font-weight-bold">
+                        <%= user.name %>
+                    </span>
+                </li>
+                <% } %>
+        </div>
+    </ul>
+</nav>

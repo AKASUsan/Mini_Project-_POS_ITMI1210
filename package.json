@@ -2,12 +2,21 @@
   "name": "miniproject_nodejs",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/AKASUsan/Mini_Project-_POS_ITMI1210#readme",
+  "bugs": {
+    "url": "https://github.com/AKASUsan/Mini_Project-_POS_ITMI1210/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKASUsan/Mini_Project-_POS_ITMI1210.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon ./bin/www"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

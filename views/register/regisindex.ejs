@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css"
+        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous" />
+    <script src="js/jquery-3.4.1.slim.min.js"
+        integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+        crossorigin="anonymous"></script>
+    <script src="js/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="js/bootstrap.min.js"
+        integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/all.css"
+        integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous" />
+</head>
+
+<body>
+    <div class="container">
+        <h2>Register</h2>
+
+        <% if (typeof error !=="undefined" ) { %>
+            <p class="error alert alert-danger" role="alert">
+                <%= error %>
+            </p>
+            <% } %>
+
+                <form action="/register" method="POST">
+                    <label>Name:</label>
+                    <input type="text" name="name" required value="<%= typeof old !== 'undefined' && old ? old.name : '' %>">
+
+                    <label>Email:</label>
+                    <input type="email" name="email" required value="<%= typeof old !== 'undefined' && old ? old.email : '' %>">
+
+                    <label>Phone:</label>
+                    <input type="text" name="phone" required value="<%= typeof old !== 'undefined' && old ? old.phone : '' %>">
+
+                    <label>Password:</label>
+                    <input type="password" name="password" required>
+
+                    <label>Confirm Password:</label>
+                    <input type="password" name="confirmPassword" required>
+
+                    <button class="btn btn-primary" type="submit" onclick="return confirm('ยืนยันข้อมูลการสมัครสมาชิก')">Register</button>
+                    <a href="/" class="btn-cancel">กลับหน้าแรก</a>
+                </form>
+
+                <p>Already have an account? <a href="/login">Login</a></p>
+    </div>
+</body>
+
+</html>
